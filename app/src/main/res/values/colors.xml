@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="primary">#BB86FC</color>
+    <color name="primary_variant">#7B61FF</color>
+    <color name="on_background">#FFFFFF</color>
+    <color name="on_surface">#FFFFFFDE</color>
+    <color name="note_text">#FFFFFF</color>
+    <color name="cents_text">#BB86FC</color>
+    <color name="frequency_text">#AAAAAA</color>
+    <color name="harmonic_bar_active">#BB86FC</color>
+    <color name="harmonic_bar_inactive">#333333</color>
+    <color name="harmonic_label">#AAAAAA</color>
+    <color name="silence_text">#555555</color>
+</resources>
